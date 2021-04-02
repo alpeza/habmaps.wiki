@@ -5,6 +5,8 @@ _Security Group_
 
 ![red.png](imgs/red.png)
 
+> Si se quiere hacer uso del Kibana hay que exponer tambien el puerto __5601__
+
 1.- Nos conectamos a la maquina EC2
 ```
 ssh -i "miubuntuone.pem" ubuntu@ec2-13-212-71-88.ap-southeast-1.compute.amazonaws.com
